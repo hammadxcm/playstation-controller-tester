@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.0",
-    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/manrope": "^5.3.2",
     "html-to-image": "^1.11.13",
     "motion": "14.14.0",
     "react": "^19.3.1",
